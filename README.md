@@ -4,6 +4,8 @@ Collection of software tools to model and remove the effect of source structure 
 
 Authors: Fr&eacute;d&eacute;ric Jaron, Victor P&eacute;rez-D&iacute;ez
 
+Contact: [Frederic Jaron](mailto:Frederic.Jaron@tuwien.ac.at)
+
 ## Getting started
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
