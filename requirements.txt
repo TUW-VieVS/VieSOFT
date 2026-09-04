@@ -1,0 +1,8 @@
+The Python scripts fitngauss.py and fitngauss_contours.py depend on
+the following Python libraries. The version numbers reported here have
+been confirmed to work. Other versions may or may not work.
+
+astropy-8.0.1
+scipy-1.18.0
+numpy-2.5.2
+matplotlib-3.11.0
