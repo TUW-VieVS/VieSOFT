@@ -2,6 +2,8 @@
 
 Collection of software tools to model and remove the effect of source structure in VLBI Level-1 data.
 
+Authors: Fr&eacute:deric Jaron, Victor Perez-Diez
+
 ## Getting started
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
