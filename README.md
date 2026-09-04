@@ -4,7 +4,7 @@ Collection of software tools to model and remove the effect of source structure 
 
 Authors: Fr&eacute;d&eacute;ric Jaron, Victor P&eacute;rez-D&iacute;ez
 
-Contact: [Frederic Jaron](mailto:Frederic.Jaron@tuwien.ac.at)
+Contact: [Fr&eacute;d&eacute;ric Jaron](mailto:Frederic.Jaron@tuwien.ac.at)
 
 ## Getting started
 
