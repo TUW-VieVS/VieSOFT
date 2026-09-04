@@ -2,7 +2,7 @@
 
 Collection of software tools to model and remove the effect of source structure in VLBI Level-1 data.
 
-Authors: Fr&eacute;deric Jaron, Victor Perez-Diez
+Authors: Fr&eacute;d&eacute;ric Jaron, Victor P&eacute;rez-D&iacute;ez
 
 ## Getting started
 
