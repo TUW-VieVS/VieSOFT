@@ -8,7 +8,7 @@ Contact: [Fr&eacute;d&eacute;ric Jaron](mailto:Frederic.Jaron@tuwien.ac.at)
 
 ## References
 
-Jaron, F., Baldreich, L., B&ouml;hm, J., Charlot, P., Collioud, A., Gruber, J., Kr&aacute;sn&aacute;, H., Mart&iacuute;-Vidal, I., Nothnagel, A., P&eacute;rez-D&iacute;ez, V. (2024). Mitigating Source Structure in Geodetic VLBI on the Visibility Level. In: Proceedings of the 16th EVN Symposium, Ed. E. Ros, P. Benke, S. A. Dzib, I. Rottmann, & J. A. Zensus, Bonn: Max-Planck-Institut f&uuml;r Radioastronomie, 2024, pages 145-148
+Jaron, F., Baldreich, L., B&ouml;hm, J., Charlot, P., Collioud, A., Gruber, J., Kr&aacute;sn&aacute;, H., Mart&iacute;-Vidal, I., Nothnagel, A., P&eacute;rez-D&iacute;ez, V. (2024). Mitigating Source Structure in Geodetic VLBI on the Visibility Level. In: Proceedings of the 16th EVN Symposium, Ed. E. Ros, P. Benke, S. A. Dzib, I. Rottmann, & J. A. Zensus, Bonn: Max-Planck-Institut f&uuml;r Radioastronomie, 2024, pages 145-148
 
 ## Getting started
 
